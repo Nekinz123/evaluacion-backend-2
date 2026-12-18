@@ -19,28 +19,22 @@ DB_PASSWORD=contraseña
 `SECRET_KEY` es obligatoria. Luego aplicar migraciones (incluyen datos de prueba):
 python manage.py migrate
 python manage.py runserver
-
-Dewspues, hay que importar el respaldo `respaldo.sql` con estructura y registros precargados:
-mysql -u usuario -p < respaldo.sql(o puede hacerse desde workbench importando la data en un esquema nuevo)
+Los registros precargados se aplican automaticamente al correr "migrate"
 
 ### Datos precargados
-
 **Clientes**
-
 | ID | RUT | Nombre | Correo | Teléfono |
 | 1 | 12345678-5 | Juan Pérez González | juan.perez@gmail.com | +56912345678 |
 | 2 | 23456789-K | María Fernanda Soto | maria.soto@gmail.com | +56923456789 |
 | 3 | 15678901-2 | Carlos Andrés Muñoz | carlos.munoz@gmail.com | +56934567890 |
 
 **Categorías de servicio**
-
 | ID | Nombre | Descripción | Activa |
 | 1 | Mantención Preventiva | Revisiones periódicas y cambio de fluidos y filtros. | Sí |
 | 2 | Frenos | Inspección, rectificación y cambio de sistema de frenos. | Sí |
 | 3 | Diagnóstico Electrónico | Categoría temporalmente fuera de servicio. | No |
 
 **Vehículos**
-
 | ID | Patente | Marca | Modelo | Año | Propietario |
 | 1 | ABCD12 | Toyota | Yaris | 2020 | Juan Pérez González |
 | 2 | EFGH34 | Hyundai | Tucson | 2019 | María Fernanda Soto |
@@ -48,7 +42,6 @@ mysql -u usuario -p < respaldo.sql(o puede hacerse desde workbench importando la
 | 4 | MNOP78 | Kia | Rio | 2022 | Juan Pérez González |
 
 **Órdenes de trabajo**
-
 | Folio | Vehículo | Categoría | Diagnóstico | Costo total | Estado |
 | OT-001 | ABCD12 | Mantención Preventiva | Revisión inicial de mantención programada. | $89.990 | INGRESADA |
 | OT-002 | EFGH34 | Frenos | Pastillas de freno delanteras desgastadas. | $120.000 | EN_REPARACION |
