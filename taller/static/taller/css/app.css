@@ -1,0 +1,12 @@
+body.modal-open {
+    padding-right: 0 !important;
+}
+
+#formFields .form-group:last-child {
+    margin-bottom: 0;
+}
+
+#modalError,
+#alerts .alert {
+    white-space: pre-line;
+}
