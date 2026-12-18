@@ -212,9 +212,9 @@ CREATE TABLE `taller_cliente` (
   UNIQUE KEY `correo` (`correo`)
 ) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
-INSERT INTO `taller_cliente` (`id`, `rut`, `nombre`, `correo`, `telefono`) VALUES (1, '12345678-5', 'Juan Pérez González', 'juan.perez@example.com', '+56912345678');
-INSERT INTO `taller_cliente` (`id`, `rut`, `nombre`, `correo`, `telefono`) VALUES (2, '23456789-K', 'María Fernanda Soto', 'maria.soto@example.com', '+56923456789');
-INSERT INTO `taller_cliente` (`id`, `rut`, `nombre`, `correo`, `telefono`) VALUES (3, '15678901-2', 'Carlos Andrés Muñoz', 'carlos.munoz@example.com', '+56934567890');
+INSERT INTO `taller_cliente` (`id`, `rut`, `nombre`, `correo`, `telefono`) VALUES (1, '12345678-5', 'Juan Pérez González', 'juan.perez@gmail.com', '+56912345678');
+INSERT INTO `taller_cliente` (`id`, `rut`, `nombre`, `correo`, `telefono`) VALUES (2, '23456789-K', 'María Fernanda Soto', 'maria.soto@gmail.com', '+56923456789');
+INSERT INTO `taller_cliente` (`id`, `rut`, `nombre`, `correo`, `telefono`) VALUES (3, '15678901-2', 'Carlos Andrés Muñoz', 'carlos.munoz@gmail.com', '+56934567890');
 
 DROP TABLE IF EXISTS `taller_categoriaservicio`;
 CREATE TABLE `taller_categoriaservicio` (

@@ -7,19 +7,19 @@ CLIENTES = [
     {
         'rut': '12345678-5',
         'nombre': 'Juan Pérez González',
-        'correo': 'juan.perez@example.com',
+        'correo': 'juan.perez@gmail.com',
         'telefono': '+56912345678',
     },
     {
         'rut': '23456789-K',
         'nombre': 'María Fernanda Soto',
-        'correo': 'maria.soto@example.com',
+        'correo': 'maria.soto@gmail.com',
         'telefono': '+56923456789',
     },
     {
         'rut': '15678901-2',
         'nombre': 'Carlos Andrés Muñoz',
-        'correo': 'carlos.munoz@example.com',
+        'correo': 'carlos.munoz@gmail.com',
         'telefono': '+56934567890',
     },
 ]
